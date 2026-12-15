@@ -28,3 +28,12 @@ SHA-1 for `resource-pack-sha1`:
 ## Datapacks
 
 The matching datapacks are not in this repo. The resource pack only provides textures and models; the recipes and items come from the datapacks.
+
+## Vertical Slabs mod
+
+The server also uses the Vertical Slabs mod (a vertical version of every vanilla slab). Every player needs it to join, and it must match the loader you play on.
+
+- NeoForge: https://github.com/Xtitan24/senthios-resource-pack/releases/download/vertslabs-1.0.2/vertslabs-neoforge-1.0.2%2Bmc26.4.jar
+- Fabric (also needs Fabric API): https://github.com/Xtitan24/senthios-resource-pack/releases/download/vertslabs-1.0.2/vertslabs-fabric-1.0.2%2Bmc26.4.jar
+
+All releases: [Releases](../../releases). The resource pack is under tag `v1`, the mod under tags like `vertslabs-1.0.2`.
