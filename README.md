@@ -37,3 +37,9 @@ The server also uses the Vertical Slabs mod (a vertical version of every vanilla
 - Fabric (also needs Fabric API): https://github.com/Xtitan24/senthios-resource-pack/releases/download/vertslabs-1.0.2/vertslabs-fabric-1.0.2%2Bmc26.4.jar
 
 All releases: [Releases](../../releases). The resource pack is under tag `v1`, the mod under tags like `vertslabs-1.0.2`.
+
+## License
+
+The Vertical Slabs mod and the files in this repository are under the [MIT License](LICENSE).
+
+The MIT License does **not** cover the resource pack download. It is made of other people's work (Vanilla Tweaks, Vanilla+, Crop & Kettle and Jake's Build Tools), and each of those stays under its authors' own terms.
